@@ -18,6 +18,8 @@ def public_path(name):
     path = PurePosixPath(name)
     if path.is_absolute() or not path.parts or any(p.startswith('.') for p in path.parts):
         return False
+    if path.parts[:3] == ('assets', 'img', 'portfolio') and path.suffix.lower() in {'.mp4', '.webm'}:
+        return True
     return name in ROOT_FILES or (
         path.parts[0] == 'assets' and len(path.parts) > 2
         and path.parts[1] in {'css', 'js', 'font', 'img'} and path.suffix.lower() in ASSET_TYPES

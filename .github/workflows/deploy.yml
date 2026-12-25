@@ -25,7 +25,10 @@ jobs:
       - name: Run deployment tests
         run: python3 -m unittest discover -s tests -v
       - name: Check JavaScript syntax
-        run: node --check assets/js/main.js
+        run: |
+          node --check assets/js/main.js
+          node --check assets/js/portfolio-data.js
+          node --check assets/js/portfolio.js
       - name: Validate site and package public files
         run: python3 scripts/build_site.py --output "$RUNNER_TEMP/site-check" --revision "$GITHUB_SHA"
 

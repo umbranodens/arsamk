@@ -63,7 +63,10 @@
   }
   </script>
   <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/portfolio.css">
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/portfolio-data.js" defer></script>
+  <script src="assets/js/portfolio.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main-content" data-i18n="skip">Ke konten utama</a>
@@ -134,10 +137,42 @@
         <div class="work-heading"><h2 id="work-title"><span data-i18n="workLine1">Ruang untuk</span><span class="red" data-i18n="workLine2">hasil kerja.</span></h2></div>
         <div class="work-space">
           <figure class="work-visual"><img src="assets/img/optimized/portfolio-exhibit-768.webp" srcset="assets/img/optimized/portfolio-exhibit-480.webp 480w, assets/img/optimized/portfolio-exhibit-768.webp 768w, assets/img/optimized/portfolio-exhibit-1200.webp 1200w, assets/img/optimized/portfolio-exhibit-1536.webp 1536w" sizes="(max-width: 640px) calc(100vw - 44px), (max-width: 760px) 90vw, (max-width: 1100px) calc(58vw - 27px), (max-width: 1422px) calc(58vw - 41px), 782px" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="image-error" data-i18n="imageError">Ilustrasi tidak dapat ditampilkan.</span><span class="work-cross cross-tl" aria-hidden="true"></span><span class="work-cross cross-tr" aria-hidden="true"></span><span class="work-cross cross-bl" aria-hidden="true"></span><span class="work-cross cross-br" aria-hidden="true"></span></figure>
-          <div class="work-empty"><p class="empty-label" data-i18n="workStatus">Portfolio</p><h3 data-i18n="workEmptyTitle">Karya belum
-ditampilkan.</h3><p data-i18n="workEmptyBody">Belum ada materi proyek yang dipublikasikan di halaman ini. Hubungi kami untuk membahas kebutuhan bisnis Anda.</p><div class="work-contact"><a class="text-link" href="#kontak" data-i18n="workContact">Diskusikan proyek Anda</a><svg viewBox="0 0 94 70" fill="none" aria-hidden="true"><path d="M78 5C76 32 58 44 16 46M32 34L13 47L34 56M83 24L90 26M84 36L91 41" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+          <div class="work-empty"><p class="empty-label" data-i18n="workStatus">Portfolio</p><h3 data-i18n="workIntroTitle">Karya yang
+kami bangun.</h3><p data-i18n="workIntroBody">Beberapa website dan aplikasi yang kami rancang dan kembangkan. Lihat pilihan karya di bawah untuk mengenal fitur dan proses pengerjaannya.</p><a class="portfolio-scroll-link" href="#portfolio-projects" aria-label="Lihat pilihan karya" data-i18n-aria="workBrowse"><svg viewBox="0 0 48 64" width="48" height="64" fill="none" aria-hidden="true"><path d="M24 5V55M10 41L24 55L38 41" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
         </div>
-        <p class="work-caption" data-i18n="workCaption">Gambar merupakan ilustrasi studio, bukan dokumentasi proyek atau ruang kerja asli.</p>
+        <div class="portfolio-browse"><p data-portfolio-copy="browseProjects">Geser untuk melihat karya lainnya.</p></div>
+        <div class="portfolio-carousel">
+        <button class="portfolio-project-prev" type="button" aria-controls="portfolio-projects" aria-label="Karya sebelumnya" data-portfolio-label="previousProject" disabled><span aria-hidden="true">←</span></button>
+        <div class="portfolio-projects" id="portfolio-projects" role="group" aria-label="Daftar karya" data-portfolio-label="projectList">
+          <button class="portfolio-card" type="button" data-project="euroindo" aria-haspopup="dialog" aria-controls="portfolio-dialog" disabled>
+            <span class="portfolio-cover"><span class="portfolio-cover-placeholder"><span class="portfolio-cover-name">Euro Indo Lines</span><span class="portfolio-cover-status" data-portfolio-copy="pendingImages">Gambar proyek menyusul</span></span></span>
+            <span class="portfolio-card-info"><span class="portfolio-card-copy"><span class="portfolio-card-title" data-project-title>Euro Indo Lines</span><span class="portfolio-card-category" data-project-category>Website dan aplikasi web · Logistik</span></span><span class="portfolio-card-action" data-portfolio-copy="viewProject">Lihat karya</span></span>
+            <span class="portfolio-card-summary" data-project-summary>Website layanan kargo dan aplikasi internal untuk dokumen pengiriman, invoice, dan laporan keuangan.</span>
+          </button>
+          <button class="portfolio-card" type="button" data-project="fotoya" aria-haspopup="dialog" aria-controls="portfolio-dialog" disabled>
+            <span class="portfolio-cover"><span class="portfolio-cover-placeholder"><span class="portfolio-cover-name">Fotoya</span><span class="portfolio-cover-status" data-portfolio-copy="pendingImages">Gambar proyek menyusul</span></span></span>
+            <span class="portfolio-card-info"><span class="portfolio-card-copy"><span class="portfolio-card-title" data-project-title>Fotoya</span><span class="portfolio-card-category" data-project-category>Aplikasi web · Photobooth</span></span><span class="portfolio-card-action" data-portfolio-copy="viewProject">Lihat karya</span></span>
+            <span class="portfolio-card-summary" data-project-summary>Photobooth di browser dengan kamera HP lewat QR, frame personal, dan editor teks.</span>
+          </button>
+          <button class="portfolio-card" type="button" data-project="brewlith" aria-haspopup="dialog" aria-controls="portfolio-dialog" disabled>
+            <span class="portfolio-cover portfolio-cover-inventory"><span class="portfolio-cover-placeholder"><span class="portfolio-cover-name">Brewlith</span><span class="portfolio-cover-status" data-portfolio-copy="pendingImages">Gambar proyek menyusul</span></span></span>
+            <span class="portfolio-card-info"><span class="portfolio-card-copy"><span class="portfolio-card-title" data-project-title>Brewlith</span><span class="portfolio-card-category" data-project-category>Website brand · Food & Beverage</span></span><span class="portfolio-card-action" data-portfolio-copy="viewProject">Lihat karya</span></span>
+            <span class="portfolio-card-summary" data-project-summary>Website brand cold brew dengan animasi produk mengikuti scroll dan presentasi dua varian kopi.</span>
+          </button>
+          <button class="portfolio-card" type="button" data-project="wood-residence" aria-haspopup="dialog" aria-controls="portfolio-dialog" disabled>
+            <span class="portfolio-cover"><span class="portfolio-cover-placeholder"><span class="portfolio-cover-name">Wood Residence</span><span class="portfolio-cover-status" data-portfolio-copy="pendingImages">Gambar proyek menyusul</span></span></span>
+            <span class="portfolio-card-info"><span class="portfolio-card-copy"><span class="portfolio-card-title" data-project-title>Wood Residence</span><span class="portfolio-card-category" data-project-category>Aplikasi web · Properti & hunian</span></span><span class="portfolio-card-action" data-portfolio-copy="viewProject">Lihat karya</span></span>
+            <span class="portfolio-card-summary" data-project-summary>Website kos dengan katalog kamar, pengajuan booking, jadwal survei, dan pengelolaan melalui panel admin.</span>
+          </button>
+          <button class="portfolio-card" type="button" data-project="azameat" aria-haspopup="dialog" aria-controls="portfolio-dialog" disabled>
+            <span class="portfolio-cover"><span class="portfolio-cover-placeholder"><span class="portfolio-cover-name">Azameat</span><span class="portfolio-cover-status" data-portfolio-copy="pendingImages">Gambar proyek menyusul</span></span></span>
+            <span class="portfolio-card-info"><span class="portfolio-card-copy"><span class="portfolio-card-title" data-project-title>Azameat</span><span class="portfolio-card-category" data-project-category>Website pemesanan · Ritel pangan</span></span><span class="portfolio-card-action" data-portfolio-copy="viewProject">Lihat karya</span></span>
+            <span class="portfolio-card-summary" data-project-summary>Katalog daging sapi dengan pilihan potongan, pemesanan berdasarkan berat, dan konfirmasi lewat WhatsApp.</span>
+          </button>
+        </div>
+        <button class="portfolio-project-next" type="button" aria-controls="portfolio-projects" aria-label="Karya berikutnya" data-portfolio-label="nextProject" disabled><span aria-hidden="true">→</span></button>
+        </div>
+        <noscript><p class="portfolio-note">Aktifkan JavaScript untuk membuka detail karya dan galeri gambar.</p></noscript>
       </div>
     </section>
     <section class="contact" id="kontak" aria-labelledby="contact-title">
@@ -169,6 +204,31 @@ ditampilkan.</h3><p data-i18n="workEmptyBody">Belum ada materi proyek yang dipub
     <a class="floating-whatsapp whatsapp" href="https://wa.me/6289670001606" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp" data-i18n-aria="floatingWhatsapp"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" aria-hidden="true"><path d="M26.5 5.7A13 13 0 0 0 5.8 21.1L3.9 28.2L11.1 26.3A13 13 0 0 0 26.5 5.7Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M11 9.4C10.6 9.4 9 10.4 9 12.4C9 14.4 10.8 17.3 13.7 19.6C16.6 21.8 19.6 22.4 21.2 21.5C22.3 20.9 22.9 19.4 22.6 18.8L19.3 17.2C18.8 17 18.6 17.3 17.8 18.3C17.5 18.7 17.2 18.7 16.7 18.5C15 17.8 13.6 16.6 12.7 15C12.5 14.6 12.5 14.3 12.8 14L13.6 13C13.8 12.7 13.8 12.4 13.6 12L12.3 9.5Z" fill="currentColor"/></svg></a>
   </div>
 
+  <dialog class="portfolio-dialog" id="portfolio-dialog" aria-labelledby="portfolio-title">
+    <div class="portfolio-dialog-head"><p><span data-portfolio-copy="projectDetail">Detail karya</span><span aria-hidden="true"> / </span><span id="portfolio-category"></span></p><button class="portfolio-close" type="button" autofocus><span data-portfolio-copy="close">Tutup</span><span aria-hidden="true"> ×</span></button></div>
+    <div class="portfolio-gallery">
+      <figure class="portfolio-image-stage" data-state="loading" aria-busy="true">
+        <img id="portfolio-image" width="1280" height="800" alt="" decoding="async">
+        <span class="portfolio-image-status" role="status"></span>
+        <div class="portfolio-slide-navigation"><button type="button" class="portfolio-prev" data-portfolio-label="previousImage" aria-label="Gambar sebelumnya"><span aria-hidden="true">←</span></button><button type="button" class="portfolio-next" data-portfolio-label="nextImage" aria-label="Gambar berikutnya"><span aria-hidden="true">→</span></button></div>
+      </figure>
+      <div class="portfolio-gallery-controls">
+        <div class="portfolio-thumbnails" role="group" data-portfolio-label="chooseImage" aria-label="Pilih gambar"></div>
+      </div>
+      <p class="portfolio-image-caption" id="portfolio-image-caption" aria-live="polite"></p>
+    </div>
+    <div class="portfolio-description">
+      <p class="portfolio-project-meta"></p><h2 id="portfolio-title"></h2><p class="portfolio-summary"></p>
+      <a class="portfolio-site-link" target="_blank" rel="noopener noreferrer" hidden>
+        <span data-portfolio-copy="visitWebsite">Kunjungi website</span>
+        <span class="portfolio-site-domain"></span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+      </a>
+      <div class="portfolio-detail-columns"><div><h3 data-portfolio-copy="needs">Kebutuhan proyek</h3><p class="portfolio-needs"></p></div></div>
+      <section class="portfolio-feature-section" aria-labelledby="portfolio-features-title"><h3 id="portfolio-features-title" data-portfolio-copy="features">Fitur utama</h3><ul class="portfolio-features"></ul></section>
+      <p class="portfolio-example-note" data-portfolio-copy="exampleNote">Materi contoh. Akan diganti dengan dokumentasi dan deskripsi proyek asli.</p>
+    </div>
+  </dialog>
   <dialog class="mobile-dialog" id="mobile-menu" aria-label="Menu navigasi" data-i18n-aria="menuLabel">
     <div class="menu-head"><img class="brand-logo" src="assets/img/brand/logo-black-180.webp" srcset="assets/img/brand/logo-black-180.webp 1x, assets/img/brand/logo-black-360.webp 2x" width="360" height="106" alt="Arsa Miliar Kreasi" decoding="async"><button type="button" id="menu-close" data-i18n="close">Tutup</button></div>
     <nav aria-label="Navigasi mobile" data-i18n-aria="mobileNavigation"><a href="#tentang" data-i18n="navAbout">Tentang</a><a href="#layanan" data-i18n="navServices">Layanan</a><a href="#cara-kerja" data-i18n="navProcess">Cara kerja</a><a href="#kontak" data-i18n="navContact">Kontak</a></nav>
