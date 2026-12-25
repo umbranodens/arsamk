@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" fill="none">
+  <title>Example reporting screen</title>
+  <rect width="1280" height="800" fill="#fff"/><path d="M0 0h1280v48H0z" fill="#f8f7f3"/><path d="M0 48h1280" stroke="#e4e1d9"/>
+  <g fill="#bdb9b0"><circle cx="24" cy="24" r="5"/><circle cx="42" cy="24" r="5"/><circle cx="60" cy="24" r="5"/></g>
+  <g font-family="Arial, sans-serif"><text x="640" y="30" text-anchor="middle" fill="#77746c" font-size="13">CONTOH / EXAMPLE APPLICATION</text>
+  <path d="M0 49h242v751H0z" fill="#f2f1eb"/><path d="M242 48v752" stroke="#e2dfd6"/>
+  <text x="34" y="112" fill="#2a2a25" font-size="25" font-weight="700">Workspace.</text><rect x="20" y="296" width="202" height="48" rx="3" fill="#e9e0d8"/>
+  <g fill="#75736a" font-size="17"><text x="38" y="197">Overview</text><text x="38" y="262">Records</text><text x="38" y="392">Settings</text></g><text x="38" y="327" fill="#983c30" font-size="17" font-weight="600">Reports</text>
+  <text x="286" y="107" fill="#77746c" font-size="13">WORKSPACE / REPORTS</text><text x="286" y="160" fill="#2a2a25" font-size="34" font-weight="600">A closer look at the work</text><text x="286" y="195" fill="#77746c" font-size="17">An example monthly reporting view.</text>
+  <g fill="#f4f3ee"><rect x="286" y="230" width="460" height="166"/><rect x="766" y="230" width="470" height="166"/></g><g fill="#33332d" font-size="20" font-weight="600"><text x="310" y="269">Summary</text><text x="790" y="269">Breakdown</text></g>
+  <g fill="#d3cfc5"><rect x="310" y="294" width="395" height="9"/><rect x="310" y="318" width="300" height="9"/><rect x="310" y="342" width="355" height="9"/><rect x="790" y="294" width="395" height="9"/><rect x="790" y="318" width="270" height="9"/><rect x="790" y="342" width="345" height="9"/></g>
+  <text x="286" y="452" fill="#33332d" font-size="20" font-weight="600">Activity by period</text><text x="1236" y="452" text-anchor="end" fill="#77746c" font-size="14">Sample visualization</text>
+  <g stroke="#ebe8e0"><path d="M286 496h950M286 554h950M286 612h950M286 670h950"/></g><path d="m310 628 145-65 145 30 145-89 145 39 145-64 145 29" stroke="#b55749" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="#b55749"><circle cx="310" cy="628" r="5"/><circle cx="455" cy="563" r="5"/><circle cx="600" cy="593" r="5"/><circle cx="745" cy="504" r="5"/><circle cx="890" cy="543" r="5"/><circle cx="1035" cy="479" r="5"/><circle cx="1180" cy="508" r="5"/></g>
+  <text x="286" y="770" fill="#77746c" font-size="13">Example screen — no real project data</text></g>
+</svg>

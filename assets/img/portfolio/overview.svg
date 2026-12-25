@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" fill="none">
+  <title>Example workspace overview</title>
+  <rect width="1280" height="800" fill="#fff"/>
+  <path d="M0 0h1280v48H0z" fill="#f8f7f3"/><path d="M0 48h1280" stroke="#e4e1d9"/>
+  <g fill="#bdb9b0"><circle cx="24" cy="24" r="5"/><circle cx="42" cy="24" r="5"/><circle cx="60" cy="24" r="5"/></g>
+  <g font-family="Arial, sans-serif"><text x="640" y="30" text-anchor="middle" fill="#77746c" font-size="13">CONTOH / EXAMPLE APPLICATION</text>
+  <path d="M0 49h242v751H0z" fill="#f2f1eb"/><path d="M242 48v752" stroke="#e2dfd6"/>
+  <text x="34" y="112" fill="#2a2a25" font-size="25" font-weight="700">Workspace.</text>
+  <rect x="20" y="166" width="202" height="48" rx="3" fill="#e9e0d8"/>
+  <text x="38" y="197" fill="#983c30" font-size="17" font-weight="600">Overview</text>
+  <g fill="#75736a" font-size="17"><text x="38" y="262">Records</text><text x="38" y="327">Reports</text><text x="38" y="392">Settings</text></g>
+  <text x="286" y="107" fill="#77746c" font-size="13">WORKSPACE / OVERVIEW</text>
+  <text x="286" y="160" fill="#2a2a25" font-size="34" font-weight="600">A view of your activity</text>
+  <text x="286" y="195" fill="#77746c" font-size="17">An example dashboard for everyday operations.</text>
+  <g fill="#f4f3ee"><rect x="286" y="229" width="290" height="135"/><rect x="596" y="229" width="290" height="135"/><rect x="906" y="229" width="330" height="135"/></g>
+  <g fill="#77746c" font-size="16"><text x="308" y="266">Activities</text><text x="618" y="266">In progress</text><text x="928" y="266">Completed</text></g>
+  <g fill="#33332d" font-size="38"><text x="308" y="326">—</text><text x="618" y="326">—</text><text x="928" y="326">—</text></g>
+  <text x="286" y="416" fill="#33332d" font-size="20" font-weight="600">Activity overview</text><text x="1236" y="416" text-anchor="end" fill="#77746c" font-size="14">Sample visualization</text>
+  <g stroke="#ebe8e0"><path d="M286 464h950M286 530h950M286 596h950M286 662h950"/></g>
+  <g fill="#b55749"><path d="M330 574h70v88h-70zM451 526h70v136h-70zM572 552h70v110h-70zM693 476h70v186h-70zM814 510h70v152h-70zM935 446h70v216h-70zM1056 468h70v194h-70z"/></g>
+  <g fill="#77746c" font-size="14" text-anchor="middle"><text x="365" y="692">Mon</text><text x="486" y="692">Tue</text><text x="607" y="692">Wed</text><text x="728" y="692">Thu</text><text x="849" y="692">Fri</text><text x="970" y="692">Sat</text><text x="1091" y="692">Sun</text></g>
+  <path d="M286 738h950" stroke="#e4e1d9"/><text x="286" y="770" fill="#77746c" font-size="13">Example screen — no real project data</text>
+  </g>
+</svg>

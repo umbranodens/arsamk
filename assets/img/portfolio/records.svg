@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" fill="none">
+  <title>Example records management screen</title>
+  <rect width="1280" height="800" fill="#fff"/><path d="M0 0h1280v48H0z" fill="#f8f7f3"/><path d="M0 48h1280" stroke="#e4e1d9"/>
+  <g fill="#bdb9b0"><circle cx="24" cy="24" r="5"/><circle cx="42" cy="24" r="5"/><circle cx="60" cy="24" r="5"/></g>
+  <g font-family="Arial, sans-serif"><text x="640" y="30" text-anchor="middle" fill="#77746c" font-size="13">CONTOH / EXAMPLE APPLICATION</text>
+  <path d="M0 49h242v751H0z" fill="#f2f1eb"/><path d="M242 48v752" stroke="#e2dfd6"/>
+  <text x="34" y="112" fill="#2a2a25" font-size="25" font-weight="700">Workspace.</text>
+  <rect x="20" y="231" width="202" height="48" rx="3" fill="#e1e6dc"/>
+  <g fill="#75736a" font-size="17"><text x="38" y="197">Overview</text><text x="38" y="327">Reports</text><text x="38" y="392">Settings</text></g><text x="38" y="262" fill="#47603f" font-size="17" font-weight="600">Records</text>
+  <text x="286" y="107" fill="#77746c" font-size="13">WORKSPACE / RECORDS</text>
+  <text x="286" y="160" fill="#2a2a25" font-size="34" font-weight="600">Everything in one place</text><text x="286" y="195" fill="#77746c" font-size="17">An example view of structured item records.</text>
+  <rect x="286" y="230" width="950" height="55" fill="#f4f3ee"/><circle cx="312" cy="256" r="7" stroke="#8b877c" stroke-width="2"/><path d="m317 262 6 6" stroke="#8b877c" stroke-width="2"/><text x="340" y="263" fill="#77746c" font-size="16">Search records...</text>
+  <path d="M286 318h950v48H286z" fill="#f4f3ee"/><g fill="#77746c" font-size="14"><text x="311" y="348">ITEM NAME</text><text x="740" y="348">CATEGORY</text><text x="990" y="348">STATUS</text></g>
+  <g stroke="#e7e5dd"><path d="M286 432h950M286 499h950M286 566h950M286 633h950M286 700h950"/></g>
+  <g fill="#33332d" font-size="17"><text x="311" y="407">Example item 01</text><text x="311" y="474">Example item 02</text><text x="311" y="541">Example item 03</text><text x="311" y="608">Example item 04</text><text x="311" y="675">Example item 05</text></g>
+  <g fill="#77746c" font-size="16"><text x="740" y="407">Sample category</text><text x="740" y="474">Sample category</text><text x="740" y="541">Sample category</text><text x="740" y="608">Sample category</text><text x="740" y="675">Sample category</text><text x="990" y="407">—</text><text x="990" y="474">—</text><text x="990" y="541">—</text><text x="990" y="608">—</text><text x="990" y="675">—</text></g>
+  <text x="286" y="770" fill="#77746c" font-size="13">Example screen — no real project data</text></g>
+</svg>
